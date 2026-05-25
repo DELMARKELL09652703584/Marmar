@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Marmar</string>
+    <string name="bed_icu_title">Bed &amp; ICU</string>
+    <string name="total_beds">TOTAL BEDS</string>
+    <string name="icu_units">ICU UNITS</string>
+    <string name="available">AVAILABLE</string>
+    <string name="occupied">OCCUPIED</string>
+    <string name="beds">BEDS</string>
+    <string name="beds_list">Bed\'s List:</string>
+    <string name="go_icu">Go ICU</string>
+    <string name="icu_title">ICU Monitoring</string>
+</resources>
