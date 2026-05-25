@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="card_background">#FF1C1C2E</color>
+    <color name="card_label">#CCFFFFFF</color>
+    <color name="card_value">#FFFFFFFF</color>
+    <color name="beds_button_bg">#FFD6E4F0</color>
+    <color name="go_icu_button_bg">#FF1C1C2E</color>
+    <color name="background">#FFFFFFFF</color>
+    <color name="accent_blue">#FF4A90D9</color>
+</resources>
